@@ -1,4 +1,4 @@
-# 🚌 Análisis y Predicción de la Demanda de Transporte Público Urbano mediante la Integración de Fuentes de Datos Abiertos
+# Análisis y Predicción de la Demanda de Transporte Público Urbano mediante la Integración de Fuentes de Datos Abiertos
 
 **Trabajo Final de Máster (TFM)** — Máster Universitario en Ciencia de Datos (UOC)  
 **Área:** Big Data Analytics en Sistemas de Transporte  
@@ -8,7 +8,7 @@
 
 ---
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 Este repositorio recoge el flujo de ingeniería de datos (ETL), el análisis exploratorio, la ingeniería de características y los modelos predictivos desarrollados para estimar la **demanda diaria de viajeros en la red de autobuses de la Empresa Municipal de Transportes (EMT) de Madrid**.
 
@@ -16,7 +16,7 @@ El proyecto integra de forma automatizada cinco portales institucionales de dato
 
 ---
 
-## 🗂️ Fuentes de Datos Abiertos Utilizadas
+## Fuentes de Datos Abiertos Utilizadas
 
 | Fuente Institucional | Conjunto de Datos | Variables Principales |
 | :--- | :--- | :--- |
@@ -28,7 +28,7 @@ El proyecto integra de forma automatizada cinco portales institucionales de dato
 
 ---
 
-## ⚙️ Arquitectura y Pipeline ETL
+## Arquitectura y Pipeline ETL
 
 El procesamiento de datos se ejecuta de forma modular en **Python 3.12** garantizando la causalidad temporal y evitando cualquier fuga de información (*data leakage*):
 
