@@ -1,0 +1,23 @@
+# ==============================================================================
+# Dependencias del proyecto - Predicción de Demanda EMT Madrid (TFM UOC)
+# Entorno base: Python 3.12
+# ==============================================================================
+
+# --- Manipulación y análisis de datos ---
+pandas>=2.2,<2.3
+numpy>=1.26,<2.0
+
+# --- Modelización econométrica y Machine Learning ---
+statsmodels>=0.14,<0.15
+scikit-learn>=1.4,<1.5
+xgboost>=2.0,<2.1
+lightgbm>=4.3,<4.4
+pmdarima>=2.0.4
+
+# --- Visualización ---
+matplotlib>=3.8,<3.9
+seaborn>=0.13,<0.14
+
+# --- Ingesta vía APIs REST y entorno interactivo ---
+requests>=2.31.0
+jupyter>=1.0.0
