@@ -70,20 +70,4 @@ Sobre una demanda media diaria de ~1,33 millones de viajeros, los cuatro modelos
 * **Visualización y BI:** `matplotlib (v3.8)`, `seaborn (v0.13)`, **Power BI**
 * **Control de versiones y entorno:** Git, GitHub, VS Code / Jupyter Notebooks
 
----
 
-## Estructura del Repositorio *(ejemplo adaptable)*
-
-```text
-├── data/
-│   ├── raw/                  # Datos brutos descargados de portales Open Data
-│   └── processed/            # Dataset unificado diario (dataset_demand_madrid_daily.csv)
-├── notebooks/                # Análisis exploratorio (EDA) y prototipado
-├── src/
-│   ├── etl/                  # Scripts de ingesta, limpieza y feature engineering
-│   └── models/               # Entrenamiento y validación (SARIMAX, RF, XGBoost, LightGBM)
-├── figures/                  # Gráficos de validación 2026 e importancia de variables
-├── powerbi/                  # Cuadro de mando interactivo (.pbix)
-├── docs/                     # Memoria del TFM
-├── requirements.txt          # Dependencias del proyecto
-└── README.md
